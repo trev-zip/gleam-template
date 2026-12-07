@@ -1,5 +1,6 @@
 {
   "recommendations": [
+    "mkhl.direnv",
     "gleam.gleam",
     "jnoortheen.nix-ide",
     "oxc.oxc-vscode",
